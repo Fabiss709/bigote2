@@ -1,0 +1,86 @@
+body {
+    background: #ea4ad5;
+}
+
+
+.container {
+    position: relative;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+
+
+.mustache {
+    width: 180px;
+    height: 180px;
+    left: 100px;
+    border-radius: 50%;
+    position: absolute;
+    color: black;
+    box-shadow:
+        150px 240px 0 0 currentColor,
+        300px 240px 0 0 currentColor;
+}
+
+.mustache::before {
+    content: "";
+    position: absolute;
+    left: 30px;
+    top: 120px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    border-radius: 0 0 0 100%;
+    transform: rotate(-40deg);
+    transform-origin: right 210px;
+}
+
+.mustache::after {
+    content: "";
+    position: absolute;
+    left: 390px;
+    top: 120px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    border-radius: 0 0 100% 0;
+    transform: rotate(40deg);
+    transform-origin: left 210px;
+}
+
+
+.glasses {
+    position: absolute;
+    top: 60px;
+    left: 350px;
+    transform: translateX(-37%);
+    width: 460px;
+    height: 140px;
+}
+
+.lens {
+    width: 140px;
+    height: 140px;
+    border: 10px solid rgb(0, 0, 0);
+    border-radius: 50%;
+    position: absolute;
+    background: rgba(72, 1, 159, 0.707);
+}
+
+.lens.left {
+    left: 0;
+}
+
+.lens.right {
+    right: 0;
+}
+
+.bridge {
+    position: absolute;
+    top: 65px;
+    left: 150px;
+    width: 160px;
+    height: 20px;
+    background: black;
+    border-radius: 10px;
+}
